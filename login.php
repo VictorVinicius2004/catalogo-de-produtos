@@ -29,6 +29,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 $tituloPagina = 'Entrar';
 $semMenu = true;
+$scriptPagina = 'js/login.js';
 require 'cabecalho.php';
 ?>
 
