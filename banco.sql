@@ -24,3 +24,6 @@ INSERT INTO produtos (nome, categoria, preco, quantidade, descricao) VALUES
     ('Teclado mecânico', 'Informática', 249.90, 69, 'Teclado ABNT2 switch azul.'),
     ('Fone de ouvido',   'Áudio',       129.00, 68, 'Fone com cancelamento de ruído.'),
     ('Cabo HDMI 2m',     'Acessórios',  29.90,  67, 'Cabo HDMI 2.0 com suporte a 4K.');
+
+INSERT INTO usuarios (nome, email, senha) VALUES
+    ('user da silva', 'user.silva@email.com', '$2y$10$7u/WcAIHXVrh1ic3UCMImu0GsGqHA5Qgkcn9JEBxfLM.Q4xive8pS');

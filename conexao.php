@@ -12,4 +12,6 @@ try{
     die("Erro ao conectar com o banco de dados!: ". $e->getMessage());
 }
 
+define('CHAVE_COOKIE', '5d59ddfdecd61bd9ed9de433bd95600c8a50be5621f731249435846bb2ea0ca4');
+
 ?>
