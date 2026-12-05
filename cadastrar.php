@@ -71,9 +71,9 @@ require 'cabecalho.php';
                             <div class="invalid-feedback"></div>
                         </div>
 
-                        <div class="col-md-4">
-                            <label for="preco" class="form-label">Preço</label>
-                            <input type="number" step="0.01" min="0" class="form-control" id="preco" name="preco" value="<?= htmlspecialchars($preco) ?>">
+                        <div class="input-group has-validation">
+                            <span class="input-group-text">Preço: R$</span>
+                            <input type="number" step="0.01" min="0.01" class="form-control" id="preco" name="preco" value="<?= htmlspecialchars($preco) ?>">
                             <div class="invalid-feedback"></div>
                         </div>
 
