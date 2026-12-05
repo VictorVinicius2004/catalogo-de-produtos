@@ -56,39 +56,7 @@ require 'cabecalho.php';
 
         <div class="card">
             <div class="card-body p-4">
-                <form method="post" action="cadastrar.php" novalidate>
-                    <div class="row g-3">
-                        <div class="col-md-8">
-                            <label for="nome" class="form-label">Nome do Produto</label>
-                            <input type="text" class="form-control" id="nome" name="nome" value="<?= htmlspecialchars($nome) ?>">
-                        </div>
-
-                        <div class="col-md-4">
-                            <label for="categoria" class="form-label">Categoria</label>
-                            <input type="text" class="form-control" id="categoria" name="categoria" value="<?= htmlspecialchars($categoria) ?>">
-                        </div>
-
-                        <div class="col-md-4">
-                            <label for="preco" class="form-label">Preço</label>
-                            <input type="number" step="0.01" min="0" class="form-control" id="preco" name="preco" value="<?= htmlspecialchars($preco) ?>">
-                        </div>
-
-                        <div class="col-md-4">
-                            <label for="quantidade" class="form-label">Quantidade em Estoque</label>
-                            <input type="number" step="1" min="0" class="form-control" id="quantidade" name="quantidade" value="<?= htmlspecialchars($quantidade) ?>">
-                        </div>
-
-                        <div class="col-md-12">
-                            <label for="descricao" class="form-label">Descrição</label>
-                            <textarea class="form-control" id="descricao" name="descricao" rows="4"><?= htmlspecialchars($descricao) ?></textarea>
-                        </div>
-                    </div>
-
-                    <div class="d-flex justify-content-between mt-4">
-                        <a href="index.php" class="btn btn-light border">Cancelar</a>
-                        <button type="submit" class="btn btn-primary">Salvar Produto</button>
-                    </div>
-                </form>
+                <?php require 'form_produto.php'?>
             </div>
         </div>
     </div>
