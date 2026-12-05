@@ -1,0 +1,147 @@
+:root {
+    --destaque: #1769ad;
+    --texto: #172333;
+    --apagado: #64748b;
+    --borda: #dce3eb;
+    --escuro: #101820;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f1f4f8;
+    color: var(--texto);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.conteudo {
+    flex: 1;
+    padding-top: 40px;
+    padding-bottom: 48px;
+}
+
+.navbar {
+    background: var(--escuro);
+    padding: 14px 0;
+    border-bottom: 3px solid #287bb7;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.navbar-brand span {
+    color: #8cc9f2;
+}
+
+.busca-navbar {
+    display: flex;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.busca-navbar input {
+    min-width: 240px;
+    font-size: 14px;
+}
+
+.menu-direita {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-left: 18px;
+}
+
+.menu-direita .navbar-text {
+    font-size: 14px;
+    color: #fff;
+}
+
+.btn-novo {
+    background: var(--destaque);
+    color: #fff;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.btn-novo:hover {
+    background: #125a95;
+    color: #fff;
+}
+
+.btn-primary {
+    background: var(--destaque);
+    border-color: var(--destaque);
+}
+
+@media (max-width: 991px) {
+    .busca-navbar input { min-width: 0; flex: 1; }
+    .menu-direita { margin: 0 0 8px; flex-wrap: wrap; }
+}
+
+.card {
+    border: 1px solid var(--borda);
+    border-radius: 12px;
+    box-shadow: 0 5px 22px #20354c0a;
+}
+
+.card-produto {
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card-produto:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px #20354c1f;
+}
+
+.preco {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--destaque);
+}
+
+.caixa-login {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartao-login {
+    width: 100%;
+    max-width: 400px;
+    overflow: hidden;
+}
+
+.cartao-login .topo {
+    background: var(--escuro);
+    border-bottom: 3px solid #287bb7;
+    padding: 22px;
+    text-align: center;
+}
+
+.cartao-login .card-body {
+    padding: 28px;
+}
+
+.cartao-login h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.texto-apoio {
+    color: var(--apagado);
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+.rodape {
+    text-align: center;
+    color: var(--apagado);
+    font-size: 12px;
+    padding: 20px;
+}
