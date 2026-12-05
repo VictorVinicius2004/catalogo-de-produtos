@@ -30,7 +30,7 @@ $buscaAtual = $_GET['busca'] ?? '';
             </form>
 
             <div class="menu-direita">
-                <a href="cadastrar.php" class="btn btn-novo">+ Novo produto</a>
+                <a href="cadastrar.php" class="btn btn-primary">+ Novo produto</a>
                 <?php if (!empty($nomeUsuario)): ?>
                     <span class="navbar-text">Olá, <?= htmlspecialchars($nomeUsuario) ?></span>
                 <?php endif; ?>
