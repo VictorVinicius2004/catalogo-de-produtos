@@ -14,10 +14,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     if ($usuario && password_verify($senha, $usuario['senha'])){
         $id = $usuario['id'];
-        $assinatura = hash_hmac('sha256', (string) $id, CHAVE_COOKIE);
+        $assinatura = hash_hmac('sha256', $id, CHAVE_COOKIE);
 
         $opcoes = ['expires' => time() + 60 * 60 * 4, 'path' => '/', 'httponly' => true];
-        setcookie('usuario_id', (string) $id, $opcoes);
+        setcookie('usuario_id', $id, $opcoes);
         setcookie('assinatura', $assinatura, $opcoes);
 
         header('Location: index.php');
