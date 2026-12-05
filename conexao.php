@@ -4,9 +4,12 @@ $host=getenv('DB_HOST') ?: 'localhost';
 $usuario=getenv('DB_USER') ?: 'root';
 $senha=getenv('DB_PASS') ?: '';
 $banco=getenv('DB_NAME') ?: 'Catalogo';
+$endereco = "mysql:host=$host; dbname=$banco; charset=utf8mb4"; 
 
-mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
+try{
+    $conexao = new PDO($endereco, $usuario, $senha);
+}catch(PDOException $e){
+    die("Erro ao conectar com o banco de dados!: ". $e->getMessage());
+}
 
-$conexao = new mysqli($host, $usuario, $senha, $banco);
-
-$conexao->set_charset('utf8mb4');
+?>
