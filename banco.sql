@@ -29,5 +29,5 @@ INSERT INTO produtos (nome, categoria, preco, quantidade, descricao) VALUES
 
 INSERT INTO usuarios (nome, email, senha) VALUES
     ('user da silva', 'user.silva@email.com', '$2y$10$7u/WcAIHXVrh1ic3UCMImu0GsGqHA5Qgkcn9JEBxfLM.Q4xive8pS'),
-    ('user de souza', 'souza@email.com', '123456');
+    ('user de souza', 'souza@email.com', '$2y$12$dNLhMxqqYcexkYxQobkE4umsrs7gBVR9IJ3ZWIm7NBLugH4urtSrG');
     

@@ -1,0 +1,103 @@
+body {
+    background: #f1f4f8;
+    color: #172333;
+}
+
+.navbar {
+    background: #101820;
+    border-bottom: 3px solid #287bb7;
+}
+
+.navbar-brand {
+    font-weight: 800;
+}
+
+.navbar-brand span {
+    color: #8cc9f2;
+}
+
+.btn-primary {
+    background: #1769ad;
+    border-color: #1769ad;
+}
+
+.topo {
+    background: #101820;
+    color: #fff;
+    padding: 60px 0;
+}
+
+.topo h1 {
+    font-weight: 800;
+}
+
+.topo p {
+    font-size: 18px;
+    color: #cbd5e1;
+}
+
+.topo .origem {
+    font-size: 14px;
+    color: #8cc9f2;
+    margin-bottom: 24px;
+}
+
+.conteudo {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1769ad;
+}
+
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card p {
+    margin-bottom: 0;
+    color: #475569;
+}
+
+.table .badge {
+    background: #eaf1f8;
+    color: #365a7c;
+}
+
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tecnologias span {
+    background: #fff;
+    border: 1px solid #d5dee8;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-weight: 600;
+}
+
+pre {
+    background: #101820;
+    color: #e2e8f0;
+    padding: 16px;
+    border-radius: 8px;
+}
+
+.rodape {
+    color: #64748b;
+    font-size: 14px;
+    text-align: center;
+    padding: 20px;
+}
