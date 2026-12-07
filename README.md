@@ -3,4 +3,4 @@
 
  A senha dos usuários da silva e de souza é 123456.
 
- Página do projeto: https://victorvinicius2004.github.io/catalogo-de-produtos/
+ Demonstração no GitHub Pages: https://victorvinicius2004.github.io/catalogo-de-produtos/

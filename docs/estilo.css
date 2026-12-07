@@ -1,6 +1,15 @@
 body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background: #f1f4f8;
     color: #172333;
+}
+
+.conteudo {
+    flex: 1;
+    padding-top: 40px;
+    padding-bottom: 40px;
 }
 
 .navbar {
@@ -16,9 +25,129 @@ body {
     color: #8cc9f2;
 }
 
+.menu-direita {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.link-sobre {
+    color: #cbd5e1;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.link-sobre:hover {
+    color: #fff;
+}
+
 .btn-primary {
     background: #1769ad;
     border-color: #1769ad;
+}
+
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.section-heading h1 {
+    margin: 0;
+}
+
+.card-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e3e8ef;
+}
+
+.card-heading h2 {
+    font-size: 18px;
+    margin: 0;
+}
+
+.search-bar {
+    display: flex;
+    gap: 8px;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e3e8ef;
+}
+
+.table th {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: #546477;
+    background: #f7f9fc;
+}
+
+.table th:first-child,
+.table td:first-child {
+    padding-left: 20px;
+}
+
+.table th:last-child,
+.table td:last-child {
+    padding-right: 20px;
+}
+
+.table .badge {
+    background: #eaf1f8;
+    color: #365a7c;
+}
+
+.card-footer-custom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 20px;
+    border-top: 1px solid #e3e8ef;
+}
+
+.card-heading span,
+.card-footer-custom,
+.estado-vazio,
+.texto-apoio,
+.aviso-demo,
+.rodape {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.estado-vazio {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.aviso-demo {
+    margin-top: 16px;
+    text-align: center;
+}
+
+.caixa-login {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cartao-login {
+    width: 100%;
+    max-width: 400px;
+}
+
+.rodape {
+    text-align: center;
+    padding: 20px;
 }
 
 .topo {
@@ -42,36 +171,21 @@ body {
     margin-bottom: 24px;
 }
 
-.conteudo {
-    padding-top: 40px;
-    padding-bottom: 40px;
-}
-
-h2 {
+.sobre h2 {
     font-size: 24px;
     font-weight: 700;
     margin-bottom: 16px;
 }
 
-h3 {
+.sobre h3 {
     font-size: 18px;
     font-weight: 700;
     color: #1769ad;
 }
 
-.card {
-    border-radius: 12px;
-    overflow: hidden;
-}
-
-.card p {
+.sobre .card p {
     margin-bottom: 0;
     color: #475569;
-}
-
-.table .badge {
-    background: #eaf1f8;
-    color: #365a7c;
 }
 
 .tecnologias {
@@ -95,9 +209,18 @@ pre {
     border-radius: 8px;
 }
 
-.rodape {
-    color: #64748b;
-    font-size: 14px;
-    text-align: center;
-    padding: 20px;
+@media (max-width: 575px) {
+    .section-heading,
+    .card-footer-custom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-bar {
+        flex-wrap: wrap;
+    }
+
+    .navbar-text {
+        display: none;
+    }
 }
