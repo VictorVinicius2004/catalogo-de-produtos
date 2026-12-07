@@ -8,11 +8,12 @@ $(function () {
     $('#nome-usuario').text('Olá, ' + usuario.nome);
     $('#sair').on('click', sair);
 
+    const editando = window.location.pathname.endsWith('editar.html');
     const id = Number(new URLSearchParams(window.location.search).get('id'));
     const produtos = carregarProdutos();
     let produto = null;
 
-    if (id) {
+    if (editando) {
         produto = produtos.find(function (p) {
             return p.id === id;
         });
@@ -22,12 +23,9 @@ $(function () {
             return;
         }
 
-        document.title = 'Editar produto · BSI Informática';
-        $('#titulo').text('Editar Produto');
-        $('#salvar').text('Atualizar Produto');
         $('#nome').val(produto.nome);
         $('#categoria').val(produto.categoria);
-        $('#preco').val(produto.preco);
+        $('#preco').val(Number(produto.preco).toFixed(2));
         $('#quantidade').val(produto.quantidade);
         $('#descricao').val(produto.descricao);
     }
@@ -55,7 +53,7 @@ $(function () {
             erro = true;
         }
 
-        if ($categoria.val() === '') {
+        if ($categoria.val().trim() === '') {
             marcarErro($categoria, 'Selecione uma categoria!');
             erro = true;
         }
@@ -83,7 +81,7 @@ $(function () {
 
         const dados = {
             nome: $nome.val().trim(),
-            categoria: $categoria.val(),
+            categoria: $categoria.val().trim(),
             preco: precoNmr,
             quantidade: quantidadeNmr,
             descricao: $descricao.val().trim()

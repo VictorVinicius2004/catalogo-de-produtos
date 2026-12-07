@@ -51,16 +51,15 @@ $(function () {
 
     encontrados.forEach(function (p) {
         const linha = $('<tr>');
-        linha.append($('<td class="fw-semibold">').text(p.nome));
-        linha.append($('<td>').append($('<span class="badge">').text(p.categoria)));
+        linha.append($('<td class="fw-medium">').text(p.nome));
+        linha.append($('<td>').append($('<span class="badge text-bg-secondary">').text(p.categoria)));
         linha.append($('<td class="text-end text-nowrap">').text(formatarPreco(p.preco)));
         linha.append($('<td class="text-center">').text(p.quantidade));
         linha.append($('<td class="d-none d-lg-table-cell text-body-secondary">').text(p.descricao));
 
         const acoes = $('<td class="text-end text-nowrap">');
-        acoes.append($('<a class="btn btn-sm btn-outline-primary">Editar</a>').attr('href', 'formulario.html?id=' + p.id));
-        acoes.append(' ');
-        acoes.append($('<button type="button" class="btn btn-sm btn-outline-danger btn-excluir">Excluir</button>').data('id', p.id).data('nome', p.nome));
+        acoes.append($('<a class="btn btn-sm btn-outline-primary">Editar</a>').attr('href', 'editar.html?id=' + p.id));
+        acoes.append(' ', $('<button type="button" class="btn btn-sm btn-outline-danger btn-excluir">Excluir</button>').data('id', p.id).data('nome', p.nome));
         linha.append(acoes);
 
         $('#lista').append(linha);
