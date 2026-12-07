@@ -11,7 +11,8 @@ services:
       DB_PASS: catalogo123
       DB_NAME: Catalogo
     depends_on:
-    - db
+      db:
+        condition: service_healthy
 
   db:
     image: mysql:8.4
@@ -23,6 +24,12 @@ services:
     volumes:
       - dados_mysql:/var/lib/mysql
       - ./banco.sql:/docker-entrypoint-initdb.d/banco.sql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
 
   phpmyadmin:
     image: phpmyadmin:5
@@ -33,7 +40,8 @@ services:
       PMA_USER: root
       PMA_PASSWORD: root
     depends_on:
-      - db
+      db:
+        condition: service_healthy
 
 volumes:
   dados_mysql:

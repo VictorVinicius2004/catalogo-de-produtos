@@ -28,4 +28,6 @@ INSERT INTO produtos (nome, categoria, preco, quantidade, descricao) VALUES
     ('Cabo HDMI 2m',     'Acessórios',  29.90,  67, 'Cabo HDMI 2.0 com suporte a 4K.');
 
 INSERT INTO usuarios (nome, email, senha) VALUES
-    ('user da silva', 'user.silva@email.com', '$2y$10$7u/WcAIHXVrh1ic3UCMImu0GsGqHA5Qgkcn9JEBxfLM.Q4xive8pS');
+    ('user da silva', 'user.silva@email.com', '$2y$10$7u/WcAIHXVrh1ic3UCMImu0GsGqHA5Qgkcn9JEBxfLM.Q4xive8pS'),
+    ('user de souza', 'souza@email.com', '123456');
+    
